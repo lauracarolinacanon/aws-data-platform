@@ -1,0 +1,23 @@
+trigger:
+  branches:
+    include:
+      - main
+      -dev
+
+pr:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  pythonVersion: '3.11'
+
+stages:
+  stage: CI
+  displayName: 'continuous integration'
+  
+
+
